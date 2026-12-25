@@ -1,0 +1,25 @@
+{
+    "name": "microweber-templates/networkingspace",
+    "description": "NetworkingSpace — a standalone child of the Base template.",
+    "type": "microweber-template",
+    "authors": [
+        {
+            "name": "Microweber Team",
+            "email": "info@microweber.com"
+        }
+    ],
+    "keywords": [
+        "website",
+        "cms",
+        "template",
+        "networkingspace",
+        "coworking",
+        "child",
+        "base"
+    ],
+    "extra": {
+        "preview_url": "https://networkingspace.sites.microweber.page/",
+        "target-dir": "NetworkingSpace"
+    },
+    "license": "MIT"
+}

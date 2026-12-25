@@ -1,0 +1,11 @@
+{
+    "name": "NetworkingSpace",
+    "alias": "networkingspace",
+    "description": "NetworkingSpace \u2014 a standalone child of the Base template.",
+    "keywords": [],
+    "priority": 100,
+    "providers": [
+        "Templates\\NetworkingSpace\\Providers\\NetworkingSpaceTemplateServiceProvider"
+    ],
+    "files": []
+}

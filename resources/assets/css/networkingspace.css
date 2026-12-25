@@ -1,0 +1,409 @@
+/* =============================================================================
+   NetworkingSpace - identity CSS (ported from the legacy networking-space
+   template: assets/css/main.css / scss). Every rule is scoped under
+   body.NetworkingSpace so it never leaks into admin or other templates.
+   Grid is Bootstrap 5 (mw-framework.css is linked before this file).
+   ============================================================================= */
+
+body.NetworkingSpace {
+    font-family: Jost, sans-serif;
+    color: #000;
+    margin: 0;
+    --ns-accent: #f4a261;
+    --ns-accent-strong: #fab300;
+    --ns-accent-deep: #fa7900;
+    --ns-ink: #0c0c0c;
+}
+
+body.NetworkingSpace img {
+    max-width: 100%;
+    height: auto;
+}
+
+body.NetworkingSpace a {
+    color: var(--ns-accent);
+    text-decoration: none;
+}
+
+body.NetworkingSpace h1,
+body.NetworkingSpace h2,
+body.NetworkingSpace h3,
+body.NetworkingSpace h4,
+body.NetworkingSpace h5,
+body.NetworkingSpace h6 {
+    font-family: Jost, sans-serif;
+    font-weight: 600;
+}
+
+/* ---- Header masthead -------------------------------------------------- */
+body.NetworkingSpace .ns-topbar {
+    background: var(--ns-ink);
+    color: #fff;
+    font-size: 14px;
+}
+
+body.NetworkingSpace .ns-topbar a {
+    color: #fff;
+}
+
+body.NetworkingSpace .ns-header {
+    background: var(--ns-ink);
+    color: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    backdrop-filter: saturate(180%) blur(20px);
+}
+
+body.NetworkingSpace .ns-header .ns-brand {
+    color: #fff;
+    font-weight: 700;
+    letter-spacing: 1px;
+    font-size: 18px;
+    text-transform: uppercase;
+}
+
+body.NetworkingSpace .ns-header .menu ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 22px;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+}
+
+body.NetworkingSpace .ns-header .menu ul li a {
+    color: #fff;
+    line-height: 50px;
+    display: inline-block;
+    position: relative;
+    transition: .3s;
+    text-transform: uppercase;
+    font-size: 15px;
+}
+
+body.NetworkingSpace .ns-header .menu ul li a:hover,
+body.NetworkingSpace .ns-header .menu ul li.active a {
+    color: var(--ns-accent);
+}
+
+body.NetworkingSpace .ns-header .ns-socials a {
+    color: #fff;
+    font-size: 18px;
+    margin-left: 10px;
+}
+
+/* ---- Hero ------------------------------------------------------------- */
+body.NetworkingSpace .ns-hero {
+    position: relative;
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+    background-size: cover;
+    background-position: center;
+}
+
+body.NetworkingSpace .ns-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, .38);
+}
+
+body.NetworkingSpace .ns-hero .ns-hero-inner {
+    position: relative;
+    z-index: 1;
+    padding: 4rem 1rem;
+}
+
+body.NetworkingSpace .ns-hero h1 {
+    font-size: clamp(34px, 6vw, 64px);
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 1rem;
+}
+
+body.NetworkingSpace .ns-hero .ns-hero-sub {
+    font-size: clamp(18px, 3vw, 26px);
+    letter-spacing: 4px;
+    margin-bottom: 1.5rem;
+}
+
+body.NetworkingSpace .ns-hero .ns-hero-tag {
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+/* ---- Section rhythm --------------------------------------------------- */
+body.NetworkingSpace .ns-section {
+    padding: 5rem 0;
+}
+
+body.NetworkingSpace .ns-section-title {
+    text-align: center;
+    margin-bottom: 2.5rem;
+}
+
+body.NetworkingSpace .ns-section-title h2,
+body.NetworkingSpace .ns-section-title h3 {
+    letter-spacing: 1px;
+}
+
+/* ---- Offer cards (WHAT WE OFFER) -------------------------------------- */
+body.NetworkingSpace .ns-offer-card {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #e7e7e7;
+    padding: 3rem 2rem;
+    text-align: center;
+    transition: box-shadow .3s, transform .3s;
+}
+
+body.NetworkingSpace .ns-offer-card:hover {
+    box-shadow: 0 12px 30px rgba(0, 0, 0, .08);
+    transform: translateY(-4px);
+}
+
+body.NetworkingSpace .ns-offer-card .ns-icon {
+    font-size: 50px;
+    color: var(--ns-accent-strong);
+    margin-bottom: 1.25rem;
+    display: inline-block;
+}
+
+/* ---- Single image content (THE NETWORKING SPACE) --------------------- */
+body.NetworkingSpace .ns-feature-image {
+    text-align: center;
+}
+
+body.NetworkingSpace .ns-feature-image img {
+    display: inline-block;
+    margin: 1.5rem 0;
+}
+
+/* ---- Gallery ---------------------------------------------------------- */
+body.NetworkingSpace .ns-gallery .ns-gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+body.NetworkingSpace .ns-gallery .ns-gallery-grid img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+@media (max-width: 767px) {
+    body.NetworkingSpace .ns-gallery .ns-gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* ---- Pricing (OUR PRICES) -------------------------------------------- */
+body.NetworkingSpace .ns-pricing {
+    background: #111;
+}
+
+body.NetworkingSpace .ns-pricing .ns-pricing-title h2 {
+    color: #fff;
+    text-align: center;
+    margin-bottom: 2.5rem;
+}
+
+body.NetworkingSpace .ns-price-card {
+    height: 100%;
+    background: #fff;
+    text-align: center;
+}
+
+body.NetworkingSpace .ns-price-card .ns-price-head {
+    padding: 1rem 0;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+body.NetworkingSpace .ns-price-card.basic .ns-price-head {
+    background: #f1f1f1;
+    color: #111;
+}
+
+body.NetworkingSpace .ns-price-card.standart .ns-price-head {
+    background: var(--ns-accent-strong);
+    color: #111;
+}
+
+body.NetworkingSpace .ns-price-card.premium .ns-price-head {
+    background: var(--ns-accent-deep);
+    color: #fff;
+}
+
+body.NetworkingSpace .ns-price-card .ns-price-amount {
+    font-size: 40px;
+    font-weight: 700;
+    margin: 1.5rem 0 .25rem;
+}
+
+body.NetworkingSpace .ns-price-card .ns-price-per {
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+}
+
+body.NetworkingSpace .ns-price-card .ns-price-body {
+    padding: 0 1.5rem 2.5rem;
+}
+
+body.NetworkingSpace .ns-price-card .ns-price-body p {
+    margin: .5rem 0;
+    color: #333;
+}
+
+/* ---- What more you get ------------------------------------------------ */
+body.NetworkingSpace .ns-perk {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 1.25rem 0;
+    border-left: 2px solid #eee;
+    padding-left: 2rem;
+}
+
+body.NetworkingSpace .ns-perk .ns-perk-icon {
+    font-size: 50px;
+    color: var(--ns-accent-strong);
+    flex: 0 0 auto;
+    width: 60px;
+    text-align: center;
+}
+
+body.NetworkingSpace .ns-perk h4 {
+    margin: 0 0 .25rem;
+}
+
+body.NetworkingSpace .ns-perk p {
+    margin: 0;
+    color: #444;
+}
+
+/* ---- Work / Enjoy / Repeat split ------------------------------------- */
+body.NetworkingSpace .ns-wer {
+    background: #111;
+}
+
+body.NetworkingSpace .ns-wer .ns-wer-media {
+    min-height: 420px;
+    background-size: cover;
+    background-position: center;
+}
+
+body.NetworkingSpace .ns-wer .ns-wer-copy {
+    display: flex;
+    align-items: center;
+    padding: 3rem;
+}
+
+body.NetworkingSpace .ns-wer .ns-wer-copy h2 {
+    color: var(--ns-accent-strong);
+    font-size: clamp(40px, 7vw, 86px);
+    line-height: 1.05;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+body.NetworkingSpace .ns-wer .ns-wer-copy p {
+    color: #fff;
+}
+
+/* ---- Contact ---------------------------------------------------------- */
+body.NetworkingSpace .ns-contact .ns-contact-info {
+    padding: 3rem;
+}
+
+body.NetworkingSpace .ns-contact .ns-contact-info h2 {
+    margin-bottom: 1.5rem;
+}
+
+body.NetworkingSpace .ns-contact .ns-contact-info p {
+    font-size: 18px;
+    margin: .35rem 0;
+}
+
+body.NetworkingSpace .ns-contact .module-google-maps,
+body.NetworkingSpace .ns-contact .module-google-maps .relative {
+    min-height: 420px;
+    height: 100%;
+}
+
+/* ---- Footer ----------------------------------------------------------- */
+body.NetworkingSpace .ns-footer {
+    background: #111;
+    color: #cfcfcf;
+    padding: 4rem 0 1.5rem;
+}
+
+body.NetworkingSpace .ns-footer a {
+    color: #cfcfcf;
+}
+
+body.NetworkingSpace .ns-footer a:hover {
+    color: var(--ns-accent);
+}
+
+body.NetworkingSpace .ns-footer .ns-footer-menu ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 18px;
+    list-style: none;
+    padding: 0;
+    margin: 1rem 0 0;
+}
+
+body.NetworkingSpace .ns-footer small {
+    color: #9a9a9a;
+}
+
+body.NetworkingSpace .ns-footer .ns-footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, .1);
+    margin-top: 2.5rem;
+    padding-top: 1.25rem;
+}
+
+/* ---- Back to top ------------------------------------------------------ */
+body.NetworkingSpace #to-top {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 998;
+    background: var(--ns-accent);
+    color: #fff;
+    border: none;
+    width: 46px;
+    height: 46px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* ---- Buttons ---------------------------------------------------------- */
+body.NetworkingSpace .ns-btn {
+    display: inline-block;
+    background: var(--ns-accent-strong);
+    color: #fff;
+    border: none;
+    padding: 12px 34px;
+    border-radius: 4px;
+    font-weight: 600;
+    letter-spacing: .5px;
+    transition: background .3s;
+}
+
+body.NetworkingSpace .ns-btn:hover {
+    background: var(--ns-accent-deep);
+    color: #fff;
+}
